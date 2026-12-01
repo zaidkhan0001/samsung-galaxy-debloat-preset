@@ -1,6 +1,6 @@
 # Package Catalog
 
-This document catalogs the **104 package identifiers** included in the
+This document catalogs the **108 package identifiers** included in the
 project's One UI 9 preset file.
 
 > **Important:** This is an identification and documentation catalog,
@@ -14,7 +14,7 @@ project's One UI 9 preset file.
 
 -   Source preset name: `oneui 9`
 -   Source preset version: `1.0`
--   Package entries: **104**
+-   Package entries: **108**
 
 ## Package groups
 
@@ -137,6 +137,9 @@ project's One UI 9 preset file.
   `com.google.mainline.telemetry`                                   Mainline telemetry-related module.
   -----------------------------------------------------------------------------------------------------
 
+| `com.android.chrome` | Google Chrome browser. |
+| `com.google.android.apps.subscriptions.red` | Google One subscription and membership-related application component. |
+| `com.google.android.videos` | Google TV / video application package (availability and branding can vary by version). |
 ### Meta / Facebook components
 
   -----------------------------------------------------------------------

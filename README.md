@@ -9,6 +9,10 @@ and safe to use. you just need to copy oneui9.json.txt all text and paste to can
 
 and You're good to GO!.
 
+Also, this preset safe to use and dosent remove important pakages that u need in daily life. it removes bixby bloat,
+
+samsung bloat, google bloat, and etc junk that samsung install without needed by user and full your precious Ram and Storage...
+
 # ABOUT 
 
 The goal is to make the configuration easier to understand, review, maintain, and discuss — rather than blindly applying changes without knowing their purpose or potential impact.

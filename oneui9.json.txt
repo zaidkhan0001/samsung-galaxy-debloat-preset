@@ -107,6 +107,11 @@
         "com.sec.imslogger",
         "com.sec.modem.settings",
         "com.sec.spp.push",
-        "com.snap.camerakit.plugin.v1"
+        "com.snap.camerakit.plugin.v1",
+        "com.android.chrome",
+        "com.google.android.gm",
+        "com.google.android.apps.subscriptions.red",
+        "com.google.android.videos"
+        
     ]
 }

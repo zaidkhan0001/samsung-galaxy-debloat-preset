@@ -10,6 +10,12 @@ and safe to use. you just need to copy oneui9.json.txt all text and paste to can
 
 and You're good to GO!.
 
+# Steps
+
+you need Shizuku app and connect via wireless debugging and Canta app to import the preset from here just
+
+and copy and paste oneui9.json.txt to there!
+
 Also, this preset safe to use and dosent remove important pakages that u need in daily life. it removes bixby bloat,
 
 samsung bloat, google bloat, and etc junk that samsung install without needed by user and full your precious Ram and Storage...
